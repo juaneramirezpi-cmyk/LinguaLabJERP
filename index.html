@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LinguaLab – Plataforma de Prácticas Multilingües</title>
+
+<!-- Estilos generales -->
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fafafa;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header {
+        background: linear-gradient(135deg, #ff914d, #ffb36b);
+        color: white;
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    h1 {
+        margin: 0 0 10px 0;
+        font-size: 2.5rem;
+    }
+
+    .cta-btn {
+        margin-top: 20px;
+        background: #ffffff;
+        color: #ff914d;
+        border: none;
+        padding: 12px 25px;
+        font-size: 1rem;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .cta-btn:hover {
+        background: #ffe1cc;
+    }
+
+    section {
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    h2 {
+        color: #ff914d;
+        margin-bottom: 15px;
+    }
+
+    ul {
+        list-style: none;
+        padding-left: 0;
+    }
+    ul li::before {
+        content: "• ";
+        color: #ff914d;
+        font-weight: bold;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        transition: 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    footer {
+        background: #222;
+        color: #ccc;
+        text-align: center;
+        padding: 25px 10px;
+        margin-top: 50px;
+        font-size: 0.9rem;
+    }
+
+    iframe {
+        width: 100%;
+        min-height: 600px;
+        border: none;
+        margin-top: 20px;
+    }
+</style>
+
+<!-- Chatbot n8n -->
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+
+<script type="module">
+	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+	createChat({
+		webhookUrl: 'https://juanramirez55.app.n8n.cloud/webhook/daac4f52-d47c-4127-a994-9075b39c13d4/chat'
+	});
+</script>
+
+</head>
+<body>
+
+<!-- Sección Hero -->
+<header>
+    <h1>LinguaLab – Plataforma de Prácticas Multilingües</h1>
+    <p>Acompañamiento digital para estudiantes internacionales que desean fortalecer sus habilidades lingüísticas.</p>
+    <button class="cta-btn" onclick="document.getElementById('registro').scrollIntoView({behavior:'smooth'})">Quiero participar</button>
+</header>
+
+<!-- ¿Qué es LinguaLab? -->
+<section>
+    <h2>¿Qué es LinguaLab?</h2>
+    <p>
+        LinguaLab es una iniciativa diseñada para ofrecer acompañamiento lingüístico a estudiantes internacionales.
+        A través de retos semanales, materiales prácticos y soporte inteligente, el programa busca fomentar la
+        confianza comunicativa y facilitar la adaptación académica y cultural.
+    </p>
+</section>
+
+<!-- Objetivos -->
+<section>
+    <h2>Objetivos del programa</h2>
+    <ul>
+        <li>Mejorar competencias comunicativas en distintos idiomas.</li>
+        <li>Acompañar la integración social y académica del estudiante internacional.</li>
+        <li>Proporcionar recursos prácticos para el aprendizaje continuo.</li>
+        <li>Ofrecer tutorías y seguimiento personalizado.</li>
+        <li>Brindar soporte virtual mediante un asistente inteligente 24/7.</li>
+    </ul>
+</section>
+
+<!-- Actividades -->
+<section>
+    <h2>Actividades y beneficios</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Retos semanales</h3>
+            <p>Actividades dinámicas para practicar conversación y fluidez.</p>
+        </div>
+        <div class="card">
+            <h3>Material descargable</h3>
+            <p>Lecturas, guías y ejercicios de pronunciación.</p>
+        </div>
+        <div class="card">
+            <h3>Tutorías personalizadas</h3>
+            <p>Acompañamiento profesional y retroalimentación continua.</p>
+        </div>
+        <div class="card">
+            <h3>Asistente inteligente 24/7</h3>
+            <p>Soporte inmediato para dudas de idiomas y actividades.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Chatbot -->
+<section id="agente">
+    <h2>Asistente virtual LinguaLab</h2>
+    <p>El agente está activo en la esquina inferior derecha de la pantalla.</p>
+</section>
+
+<!-- Formulario de registro -->
+<section id="registro">
+    <h2>Formulario de contacto / registro</h2>
+
+    <!-- Google Forms incrustado -->
+    <iframe
+        src="https://docs.google.com/forms/d/e/1FAIpQLSdwMQUSykr4ScIqw22w4ISQnApsrH_wc_AODcTNXDBQRmnU_A/viewform?embedded=true"
+        width="640"
+        height="1102"
+        frameborder="0"
+        marginheight="0"
+        marginwidth="0"
+    >Cargando…</iframe>
+</section>
+
+<footer>
+    Prototipo académico – Curso de Automatización de Procesos | Universidad (ejemplo)
+</footer>
+
+</body>
+</html>
